@@ -1,0 +1,17 @@
+{
+  "name": "fnb-recipe-costing-food-cost",
+  "displayName": "Tính định lượng món ăn (Recipe Costing) và kiểm soát tỷ lệ Food Cost",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fnb-recipe-costing-food-cost",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Tính định lượng món ăn (Recipe Costing) và kiểm soát tỷ lệ Food Cost - Xây dựng bảng định lượng chuẩn (Standard Recipe Card) cho từng món ăn và đồ uống | AI Skill F&B & Lưu trú",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fnb-recipe-costing-food-cost cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fnb-recipe-costing-food-cost"
+  ]
+}
